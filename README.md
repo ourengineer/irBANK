@@ -10,6 +10,7 @@
     %%*   *%%       @@@         @@@   #@@          @@@    @@@        @@@@@     @@@     .@@@.        
     %%*   *%%       @@@       @@@@    @@@          @@@:   @@@         @@@@     @@@       @@@@       
     %%*   *%%       @@@@@@@@@@@@.    @@@            @@@   @@@          @@@     @@@        .@@@     
+```
 %%%%%%  ALL RIGHTS RESERVED TO THE AUTHORS: ALGIE BOOKSHELVES   %%%%%
 %%%%%%%%%%%%%%%%%%%  © 2019-2026  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%  We reserve the rights to all works for this project  %%%%%%%%%%%%%
@@ -24,7 +25,7 @@
 %%%%%%%%%%%%%%%%%        ALL INTELLECTUAL WORKS ARE BONAFIDE      %%%%%%%%%%%%%%
 %%%%%%%%%%%%%%    PROTECTED BEFORE DOMESTIC INTERNATIONAL LAW  %%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+```
 
 All reproductions of our material is unlawful whether complete or partial.
 # irBANK
